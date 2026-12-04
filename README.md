@@ -1,85 +1,169 @@
-<div align="center">
+<!-- ANIMATED BANNER -->
+<p align="center">
+  <img src="assets/qa-automation-workspace.svg" width="100%" alt="Amr's QA and Automation workspace"/>
+</p>
 
-# Hey, I'm Amr 👋
+<h1 align="center">Hey, I'm Amr 👋</h1>
 
-**Breaking apps before users do. QA & Automation Engineer.**
+<p align="center">
+  <img
+    src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&pause=1000&color=A78BFA&center=true&vCenter=true&width=700&lines=QA+%26+Automation+Engineer;Playwright+%7C+Selenium+%7C+Cypress;Breaking+apps+before+users+do"
+    alt="Typing SVG"
+  />
+</p>
 
-[![Website](https://img.shields.io/badge/Website-amrmoussa--hub.vercel.app-0A66C2?style=for-the-badge&logo=vercel&logoColor=white)](https://amrmoussa-hub.vercel.app/)
-[![GitHub](https://img.shields.io/badge/GitHub-Amromoussa2211-181717?style=for-the-badge&logo=github)](https://github.com/Amromoussa2211)
+<p align="center">
+  <i>Breaking apps before users do.</i>
+</p>
 
-</div>
+<br/>
 
----
+<!-- ABOUT ME -->
+<h2 align="center">🚀 About Me</h2>
 
-## 🚀 About Me
+<table>
+<tr>
+<td width="55%" valign="middle">
 
-- 🧪 **QA Engineer** in manual testing since 2012 and test automation since 2023.
+- 🧪 **QA Engineer**: manual testing since 2012, test automation since 2023.
 - 🤖 Automation with **Playwright** (4 years), **Selenium** (2), **Cypress** (1), plus **WebdriverIO + Appium** for mobile.
 - 🧱 I build suites with the **Page Object Model** design pattern.
 - 🏢 Currently at **Vast**. Before that: Wilma and Nadsoft.
 - 🎓 B.Com, Faculty of Commerce, 2003–2007.
 - 🇪🇬 Based in Cairo, Egypt.
 
----
+</td>
 
-## 🌐 Connect With Me
+<td width="45%" align="center" valign="middle">
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Amr%20Moussa-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/amr-moussa-88a9676b/)
-[![Email](https://img.shields.io/badge/Email-Amro__kaza%40hotmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:Amro_kaza@hotmail.com)
-[![X](https://img.shields.io/badge/X-@amro__kaza-000000?style=for-the-badge&logo=x&logoColor=white)](https://x.com/amro_kaza)
-[![YouTube](https://img.shields.io/badge/YouTube-@Amro__kaza-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](https://www.youtube.com/@Amro_kaza)
+<img
+  src="assets/about-me-qa.svg"
+  width="100%"
+  alt="Animated Playwright test run"
+/>
 
----
+</td>
+</tr>
+</table>
 
-## 🛠️ Tech Stack
+<br/>
 
-**Automation & Testing**
+<!-- CONNECT WITH ME -->
+<h2 align="center">🌐 Connect With Me</h2>
 
-![Playwright](https://img.shields.io/badge/Playwright-2EAD33?style=for-the-badge&logo=playwright&logoColor=white)
-![Selenium](https://img.shields.io/badge/Selenium-43B02A?style=for-the-badge&logo=selenium&logoColor=white)
-![Cypress](https://img.shields.io/badge/Cypress-17202C?style=for-the-badge&logo=cypress&logoColor=white)
-![WebdriverIO](https://img.shields.io/badge/WebdriverIO-EA5906?style=for-the-badge&logo=webdriverio&logoColor=white)
-![Appium](https://img.shields.io/badge/Appium-662D91?style=for-the-badge&logo=appium&logoColor=white)
+<p align="center">
+  <a href="https://www.linkedin.com/in/amr-moussa-88a9676b/">
+    <img src="https://img.shields.io/badge/LinkedIn-Amr%20Moussa-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
+  </a>
+  <a href="https://github.com/Amromoussa2211">
+    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
+  </a>
+  <a href="mailto:Amro_kaza@hotmail.com">
+    <img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
+  </a>
+  <a href="https://x.com/amro_kaza">
+    <img src="https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white" alt="X"/>
+  </a>
+  <a href="https://www.youtube.com/@Amro_kaza">
+    <img src="https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube"/>
+  </a>
+  <a href="https://amrmoussa-hub.vercel.app/">
+    <img src="https://img.shields.io/badge/Website-7C3AED?style=for-the-badge&logo=vercel&logoColor=white" alt="Website"/>
+  </a>
+</p>
 
-**Languages & Web**
+<br/>
 
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
-![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white)
+<!-- TECH STACK -->
+<h2 align="center">🛠️ Tech Stack</h2>
 
-**Tools**
+<h3 align="center">Automation & Testing</h3>
+<p align="center">
+  <img src="https://img.shields.io/badge/Playwright-2EAD33?style=for-the-badge&logo=playwright&logoColor=white" alt="Playwright"/>
+  <img src="https://img.shields.io/badge/Selenium-43B02A?style=for-the-badge&logo=selenium&logoColor=white" alt="Selenium"/>
+  <img src="https://img.shields.io/badge/Cypress-17202C?style=for-the-badge&logo=cypress&logoColor=white" alt="Cypress"/>
+  <img src="https://img.shields.io/badge/WebdriverIO-EA5906?style=for-the-badge&logo=webdriverio&logoColor=white" alt="WebdriverIO"/>
+  <img src="https://img.shields.io/badge/Appium-662D91?style=for-the-badge&logo=appium&logoColor=white" alt="Appium"/>
+</p>
 
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![ClickUp](https://img.shields.io/badge/ClickUp-7B68EE?style=for-the-badge&logo=clickup&logoColor=white)
-![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
+<h3 align="center">Languages & Web</h3>
+<p align="center">
+  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript"/>
+  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript"/>
+  <img src="https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white" alt="Next.js"/>
+</p>
 
----
+<h3 align="center">Tools & Environment</h3>
+<p align="center">
+  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git"/>
+  <img src="https://img.shields.io/badge/ClickUp-7B68EE?style=for-the-badge&logo=clickup&logoColor=white" alt="ClickUp"/>
+  <img src="https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white" alt="Postman"/>
+</p>
 
-## 📁 Featured Projects
+<br/>
 
-| Project | What it is | Stack |
-|---|---|---|
-| [Personal Hub](https://github.com/Amromoussa2211/amr-moussa-personal-hub) | My site about QA and automation, with a lessons page. | Next.js, Supabase, Vercel |
+<!-- FEATURED PROJECTS -->
+<h2 align="center">📁 Featured Projects</h2>
 
----
+<table>
+<tr>
+<td width="50%" valign="top">
+  <h3>Personal Hub</h3>
+  <p>My site about QA and automation, with a lessons page.</p>
+  <code>Next.js</code> <code>Supabase</code> <code>Vercel</code><br/>
+  <a href="https://github.com/Amromoussa2211/amr-moussa-personal-hub">View project</a>
+</td>
+</tr>
+</table>
 
-## 📊 GitHub Statistics
+<br/>
 
-<div align="center">
+<!-- GITHUB STATS -->
+<h2 align="center">📊 GitHub Statistics</h2>
 
-![Stats](https://github-readme-stats.vercel.app/api?username=Amromoussa2211&show_icons=true&theme=tokyonight)
-![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=Amromoussa2211&layout=compact&theme=tokyonight)
+<p align="center">
+  <img
+    src="https://github-readme-stats.vercel.app/api?username=Amromoussa2211&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true"
+    height="170"
+    alt="GitHub Stats"
+  />
+  <img
+    src="https://github-readme-stats.vercel.app/api/top-langs/?username=Amromoussa2211&layout=compact&theme=tokyonight&hide_border=true"
+    height="170"
+    alt="Top Languages"
+  />
+</p>
 
-</div>
+<p align="center">
+  <img
+    src="https://streak-stats.demolab.com?user=Amromoussa2211&theme=tokyonight&hide_border=true"
+    width="70%"
+    alt="GitHub Streak"
+  />
+</p>
 
-## 🐍 Contribution Snake
+<br/>
 
-![Snake](https://raw.githubusercontent.com/Amromoussa2211/Amromoussa2211/output/github-snake.svg)
+<!-- CONTRIBUTION SNAKE -->
+<h2 align="center">🐍 Contribution Snake</h2>
 
-*(Needs the snake workflow below.)*
+<p align="center">
+  <img
+    src="https://raw.githubusercontent.com/Amromoussa2211/Amromoussa2211/output/github-snake.svg"
+    alt="Contribution Snake Animation"
+    width="100%"
+  />
+</p>
 
-<div align="center">
+<br/>
 
-✨ Thanks for visiting my profile!
+<!-- FOOTER -->
+<p align="center">
+  <img
+    src="https://capsule-render.vercel.app/api?type=waving&color=0:667eea,50:764ba2,100:9b59b6&height=120&section=footer"
+    width="100%"
+    alt="Footer"
+  />
+</p>
 
-</div>
+<h3 align="center">✨ Thanks for visiting my profile!</h3>
